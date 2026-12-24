@@ -4,7 +4,7 @@
 
 <img width="1182" height="666" alt="Screenshot 2026-12-16 132606" src="https://github.com/user-attachments/assets/c7c2630c-7465-42f7-8795-0afba83dd5dd" />
 
-In this prototype, I used and adapted the hu-neuro-pipeline by Alexander Enge. The goal of preprocessing is to clean the EEG signal before analyzing. EEG signals are extremely sensitive and so recordings contain large amounts of noise and interference called artifacts. I used existing neuroscience libraries and an open source EEG Analysis course to implement this. For software, I utilized Python as the main programming language. I also worked with MNE-Python which is an open source library that is designed to process neuroimaging data. My goal was to learn how preprocessing works in EEG data of brainwave recordings. Attached is my presentation below:
+In this prototype, I used and adapted the hu-neuro-pipeline by Alexander Enge. The goal of preprocessing is to clean the EEG signal before analyzing. EEG signals are extremely sensitive and so recordings contain large amounts of noise and interference called artifacts. I used existing neuroscience libraries and an open source EEG Analysis course to implement this. I also worked with MNE-Python which is an open source library that is designed to process neuroimaging data. My goal was to learn how preprocessing works in EEG data of brainwave recordings. Attached is my presentation below:
 https://docs.google.com/presentation/d/1ofACyM2hPDrHVCqYxVyvKI8HHSWYTpWl1ueejXSIEMc/edit?slide=id.p#slide=id.p 
 
 
