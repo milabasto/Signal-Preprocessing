@@ -11,6 +11,9 @@ https://docs.google.com/presentation/d/1ofACyM2hPDrHVCqYxVyvKI8HHSWYTpWl1ueejXSI
 This study was specifically related to Face Perception. N170 is a type of ERP (Event Related Potential) recorded on an EEG that occurs after about 170 milliseconds of seeing a face related stimuli. N170 is a common neural marker for face recognition. The n stands for negative and there are also other neural markers that can be either negative or positive. Specifically, EEG data matrices are typically channels (electrodes) x timepoints. The array shape of the data is (33, 649216) which is looking at 33 electrode channels from one single person over 649216 time point samples.
 
 
+<img width="986" height="717" alt="topography" src="https://github.com/user-attachments/assets/9fc3ed8f-a3c9-49df-84cd-0bf5b3fbf903" />
+
+
 Tutorial used attached:
 https://colab.research.google.com/drive/1B7gUs6zfn6kRaNnlBlA_76WKNR8orzrG
 
