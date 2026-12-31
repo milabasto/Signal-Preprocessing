@@ -1,4 +1,4 @@
-# MNE-Python - Preprocessing Data
+# MNE-Python - Preprocessing Electrical Data
 
 
 
