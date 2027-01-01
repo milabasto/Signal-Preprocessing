@@ -1,7 +1,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![MNE](https://img.shields.io/badge/MNE-Python-blue)
 ![Signal Processing](https://img.shields.io/badge/Domain-Signal_Processing-purple)
-# MNE-Python - Preprocessing Electrical Data
+# MNE-Python - Preprocessing Electrode Data
 
 
 
